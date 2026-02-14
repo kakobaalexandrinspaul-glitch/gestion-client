@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestion de Clients</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="container">
+
+    <!-- ====== SECTION SAISIE ====== -->
+    <section class="form-section">
+        <div class="header">
+            <h2>Enregistrement Client</h2>
+        </div>
+
+        <form id="clientForm">
+            <div class="form-grid">
+
+                <!-- GAUCHE -->
+                <div class="left-section">
+
+                    <div class="avatar-box">
+                        <img src="https://via.placeholder.com/100" id="preview">
+                        <input type="file" id="photoInput" hidden>
+                        <button type="button" onclick="uploadPhoto()">Changer Photo</button>
+                    </div>
+
+                    <input type="text" id="nom" placeholder="Nom" required>
+                    <input type="text" id="prenom" placeholder="Prénom" required>
+
+                    <input type="email" id="email" placeholder="Email">
+                    <input type="text" id="telephone" placeholder="Téléphone">
+                              <select id="statut">
+                        <option value="">Statut</option>
+                        <option>Actif</option>
+                        <option>Inactif</option>
+                    </select>
+                    <input type="text" id="profession" placeholder="Profession">
+                    <input type="date" id="date">
+                </div>
+
+                <!-- DROITE -->
+
+            </div>
+
+            <div class="buttons">
+                <button type="reset" class="cancel">Annuler</button>
+                <button type="submit" class="save">Enregistrer</button>
+            </div>
+        </form>
+    </section>
+
+    <!-- ====== SECTION AFFICHAGE ====== -->
+    <section class="table-section">
+        <h3>Liste des Clients</h3>
+
+        <table id="clientsTable">
+            <thead>
+                <tr>
+                    <th>Photo</th>
+                    <th>Nom</th>
+                    <th>Prénom</th>
+                    <th>Email</th>
+                    <th>Téléphone</th>
+                    <th>Statut</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody></tbody>
+        </table>
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
